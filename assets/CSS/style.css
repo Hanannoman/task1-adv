@@ -1,0 +1,85 @@
+h1,h3
+{
+    text-align: center;
+    
+}
+h3{
+    color: rgb(43, 93, 158);
+}
+h1{
+   color: rgb(225, 151, 13); 
+}
+
+.labelElement
+{
+   padding: 10px 8px 10px 0;
+   color:rgb(11, 116, 181); ;
+}
+
+#add,.library,#books,.cards,.fields
+{
+    display:flex;
+}
+
+#search , #selectCategory,#Title ,#Author,#Category,#type,.cards,#changeStatus,#add,#delet,#location
+{
+      border-radius: 5px;
+}
+
+#changeStatus,#add,#delet,.cards
+{
+    border: 2px solid rgb(80, 91, 142); }
+
+#search , #selectCategory,#Title ,#Author,#Category,#type,#location
+{
+    margin: 8px 0;
+    border: 1px solid rgb(125, 158, 178);
+}
+#search , #selectCategory{
+    width:200px;}
+
+.cards
+{
+
+margin: 10px;
+padding: 10px;
+
+}
+
+.library,.fields
+{
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#search:hover, #selectCategory:hover
+{
+   width:250px;
+ border: 2px solid orange;
+}
+
+#changeStatus,#add,#delet
+{
+    background-color: rgba(217, 237, 249, 0.573);
+}
+
+#Title,#Author,#Category,#type,#location
+{
+    display: block;
+    width: 500px;
+}
+#add
+{
+  
+    justify-content: center;
+}
+#location
+{
+    display: none;
+}
+#books{
+    border-bottom: 2px solid rgb(225, 151, 13); 
+    padding: 0 20px 20px 10px;
+}

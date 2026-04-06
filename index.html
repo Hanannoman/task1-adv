@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Library Management</title>
+    <script src="./assets/TS/index.js" defer></script>
+    <link rel="stylesheet" href="./assets/CSS/style.css">
+</head>
+
+<body>
+     <div class="library">
+          <h1> Library Management System</h1>
+
+        <!-- قسم لاستعراض الكتب الموجودة بالمكتبة -->
+      <section>
+        
+          <h3> Books and Their Availability in the Library</h3>
+     
+   <div class="fields">
+       <div>
+         <label class="labelElement"> Search By Author Or Book Name:</label>
+       <input type="text"  id="search" oninput="search()">
+      </div>
+      <div>
+        <label class="labelElement" > Filter By Category:</label>
+        <select name="" id="selectCategory" onchange="filtering()">
+         <option value="All">All</option>
+         <option value="Software">Software</option>
+         <option value="Sports"> Sports</option>
+    
+        </select>
+        
+      
+       </div>
+      
+   </div>
+    
+ 
+     <div id="books"></div>
+
+      
+     </section>
+ 
+  <!-- قسم ليتمكن المستخدم من اضافة كتب للمكتبة -->
+     <section>
+        
+     <div>
+      <h3>Add Book By User</h3>
+      <div class="form">
+       <input type="text" placeholder="Enter Author name"   id="Author"/>
+       <input type="text" placeholder="Enter The Title" id="Title" />
+       <select  id="Category">
+     
+         <option value="Software">Software</option>
+         <option value="Sports">Sports</option>
+        </select>
+        <select  id="type" onchange="selectType()">
+           <option value="NormalBook ">NormalBook </option>
+           <option value="Reference">Reference</option>
+         </select>
+      <input type="text" id="location" placeholder="Enter location code">
+       <button id="add" onclick="AddBook()">Add Book To The Library</button>
+     </div>
+    </div>
+     </div>
+
+     </section>
+ 
+</div>
+   
+</body>
+</html>
